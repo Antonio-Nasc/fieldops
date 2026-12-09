@@ -1,0 +1,20 @@
+# dependências
+node_modules/
+
+# builds
+dist/
+build/
+.next/
+.turbo/
+coverage/
+
+# variáveis de ambiente (NUNCA versionar)
+.env
+.env.*
+!.env.example
+
+# sistema / editor
+.DS_Store
+*.log
+.vscode/*
+!.vscode/extensions.json
